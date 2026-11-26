@@ -1,0 +1,39 @@
+MISSING VALUES
+                missing  percent
+science               6     5.00
+computer              6     5.00
+history               5     4.17
+english               4     3.33
+math                  4     3.33
+study_hours           3     2.50
+attendance_pct        3     2.50
+
+INSIGHTS
+Class average (overall): 58.73
+Median average: 58.28  |  Std dev: 7.91
+Strongest subject: computer (62.79)
+Weakest subject:   math (54.21)
+Pass rate (avg >= 40): 100.0%
+
+Top 5 students:
+        name  average grade
+ Priya Joshi    77.74    B+
+Aditya Singh    75.16    B+
+  Yash Singh    73.02    B+
+ Vivaan Nair    72.66    B+
+  Yash Patil    72.62    B+
+
+At-risk students (avg < 50): 14
+
+Average by section:
+class_section
+A    57.94
+B    59.54
+C    58.97
+
+Average by gender:
+gender
+Female    58.42
+Male      59.00
+Correlation of study_hours with average: 0.87
+Correlation of attendance_pct with average: 0.22
